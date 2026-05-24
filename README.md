@@ -16,3 +16,4 @@ docker compose up
 http://localhost:3001
 http://localhost:3001/admin/login
 # Senova
+# Senova
